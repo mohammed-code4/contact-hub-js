@@ -4,7 +4,7 @@ Simple front-end contact management UI built in with JavaScript.
 
 ### Live Demo (GitHub Pages)
 
-- `https://mohammeddev1.github.io/contactHub-js/`
+- `https://mohammed-dev4.github.io/contact-hub-js/`
 
 ### Tech Stack: 
 - HTML 
@@ -23,8 +23,8 @@ Simple front-end contact management UI built in with JavaScript.
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/mohammeddev1/contactHub-js.git
-   cd contactHub-js
+   git clone https://github.com/mohammed-dev4/contact-hub-js.git
+   cd contact-hub-js
    ```
 
 2. **Open in a browser**
